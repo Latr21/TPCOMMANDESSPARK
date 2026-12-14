@@ -1,0 +1,9 @@
+events/*
+!events/.gitkeep
+resultats/*
+!resultats/.gitkeep
+notebooks/.ipynb_checkpoints/
+
+# Données fournies (375 Mo)
+data/
+.DS_Store
